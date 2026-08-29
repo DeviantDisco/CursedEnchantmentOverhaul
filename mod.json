@@ -1,0 +1,11 @@
+{
+	"modname": "Cursed Enchantment Overhaul",
+	"moddesc": "A mod implementing a wide variety of curses, hexes and enchantments",
+	"author": "DeviantDisco",
+	"modbuild": "1.2.1",
+	"gamemajor": 5,
+	"gameminor": 4,
+	"gamepatch_min": 78,
+	"gamepatch_max": -1,
+	"priority": -12
+}
